@@ -1,8 +1,16 @@
-# Check-In App
-
-|[Deployment Guide](/Deployment-Guide)|User Guide|Configuration|Architecture|Cost estimates|
-|-|-|-|-|-|-|
-
+# Summary
 Optus Check-In App is a Teams app to manage room bookings and meeting attendance. Meeting hosts and check themselves and guests into a booked room, whilst ensuring they do not exceed COVID-19 capacity limits. Attendance data is stored and can be accessed by Admins in case of a COVID-19 case.
 
+# Useful Links
+- [Buleprint](https://engagesq.sharepoint.com/:w:/s/MicrosoftSLATEEnvisioningProgramme/EefbWV1myrRKttpFb62fu0IB8GCTPGI4R5Ig48vbh03q7Q?e=aoA2en)
+- [Mockups](https://engagesq.sharepoint.com/:p:/s/MicrosoftSLATEEnvisioningProgramme/EVAoC2NILPFDigegOpDIgJQBBFvxFnK28RkouWYnMtK2Zw?e=pUWrH8)
+- [Figma](https://www.figma.com/file/0JlDnfiG7bEYpLSIvA2sH2/SLATE-Mockups?node-id=1%3A3)
+- [Envisioning eport](https://engagesq.sharepoint.com/:w:/s/MicrosoftSLATEEnvisioningProgramme/EeqsmYSb3QNJpqr8xiNa8_4B4XquWEE4ay_2DKoL6y1J_A?e=eW8RSm)
+- [Deployment Guide]()
+- [User Guide]()
+- [Configuration]()
+- [Architecture]()
+- [Cost estimates]()
+
+# Screen Shots
 ![image.png](/.attachments/image-7d956c42-2437-47c6-b3e5-c6a7dc66e9af.png)
