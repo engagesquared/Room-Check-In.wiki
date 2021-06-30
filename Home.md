@@ -1,4 +1,4 @@
-|[Deployment Guide](./Deployment-Guide)|[User Guide](./User-Guide)|[Configuration](./Configuration)|[Architecture](/Architecture-diagram)|[Cost estimates](/Cost-estimates)|[Known Issues](/Known-Issues)
+|[Deployment Guide](./Deployment-Guide)|[User Guide](./User-Guide)|[Configuration](./Configuration)|[Architecture](./Architecture-diagram)|[Cost estimates](./Cost-estimates)|[Known Issues](./Known-Issues)
 |-|-|-|-|-|-|
 
 # Summary
