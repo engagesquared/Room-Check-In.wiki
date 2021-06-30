@@ -8,6 +8,6 @@ Note: this has been priced for a proof-of-concept situation however could scale 
 
 Azure pricing calculator: https://azure.microsoft.com/pricing/calculator
 
-![image.png](/.attachments/image-5e101364-f9a1-4ec5-be76-fb4d472398ca.png)
+![image.png](./.attachments/image-5e101364-f9a1-4ec5-be76-fb4d472398ca.png)
 
  
