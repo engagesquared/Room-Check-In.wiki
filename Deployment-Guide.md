@@ -1,1 +1,1 @@
-Refer to the repo [Read Me](#) file for app deployment instructions
+Refer to the repo [Read Me](https://github.com/engagesquared/Room-Check-In/blob/main/README.md) file for app deployment instructions
